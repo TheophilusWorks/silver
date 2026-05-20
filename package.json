@@ -1,0 +1,44 @@
+{
+  "name": "@theophilusdev/silver",
+  "version": "1.0.0",
+  "description": "A typed node pipeline for building your own bot message formatter.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "release": "npm run build && npm publish"
+  },
+  "keywords": [
+    "formatter",
+    "typescript",
+    "bot"
+  ],
+  "author": "theophilusdev",
+  "license": "GNU GPLV3",
+    "publishConfig": {
+    "access": "public"
+  },
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheophilusWorks/silver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TheophilusWorks/silver/issues"
+  },
+  "homepage": "https://github.com/TheophilusWorks/silver#readme",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
